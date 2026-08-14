@@ -1,0 +1,17 @@
+{
+  "name": "application",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --conditions=development --loader ./runtime-alias.js --import tsx index.js",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "jsonc-parser": "^3.3.1",
+    "package": "file:../package"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
